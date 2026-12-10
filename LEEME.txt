@@ -11,6 +11,9 @@ CÓMO EMPEZAR
 2. En Steam: clic derecho en Deadlock > Propiedades > Opciones de lanzamiento, y escribí:
        -condebug
    Así LOCKSMITH detecta tu héroe, tus rivales y el reloj de la partida.
+   Además, en las opciones de video del juego poné "Ventana sin bordes" (no "Pantalla
+   completa"). En pantalla completa los avisos solo suenan: si se mostraran, Windows
+   minimizaría el juego.
 3. La primera vez te pide tu cuenta de Steam (el número o el enlace
    steamcommunity.com/profiles/...). Es para MI PERFIL y para saber de qué equipo sos.
    Podés saltearlo y ponerla después en MI PERFIL.
