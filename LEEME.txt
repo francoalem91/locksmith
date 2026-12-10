@@ -1,0 +1,30 @@
+LOCKSMITH - ayudante para Deadlock
+==================================
+
+App hecha por fans. NO es oficial: no tiene relación con Valve ni con Deadlock.
+Los datos (builds, estadísticas, partidas) salen de deadlock-api.com.
+
+CÓMO EMPEZAR
+1. Descomprimí esta carpeta donde quieras (por ejemplo en Documentos) y abrí LOCKSMITH.exe.
+   Windows puede avisar "Windows protegió su PC" porque el programa no está firmado:
+   tocá "Más información" y después "Ejecutar de todas formas".
+2. En Steam: clic derecho en Deadlock > Propiedades > Opciones de lanzamiento, y escribí:
+       -condebug
+   Así LOCKSMITH detecta tu héroe, tus rivales y el reloj de la partida.
+3. La primera vez te pide tu cuenta de Steam (el número o el enlace
+   steamcommunity.com/profiles/...). Es para MI PERFIL y para saber de qué equipo sos.
+   Podés saltearlo y ponerla después en MI PERFIL.
+4. La primera vez baja los datos del juego: tarda unos minutos. Después se actualiza sola
+   cuando sale un parche.
+
+QUÉ HACE
+- BUILDS: las 3 builds más recomendadas de tu héroe. Tocá una para verla completa
+  (con su número para buscarla en el juego).
+- RIVALES: detecta a tus rivales al empezar la partida, qué ítems comprar contra cada uno,
+  su rango y cómo les va con su héroe.
+- MI PERFIL: tus estadísticas y la revisión de cada partida.
+- Relojes de objetivos (Ctrl+Shift+F9 en 0:00 para sincronizar si no se detecta solo).
+- Ctrl+Shift+K muestra u oculta la ventana. La X la manda al lado del reloj de Windows;
+  para cerrarla del todo: clic derecho en la llave > Salir.
+
+Tus datos quedan en la carpeta "datos", al lado del .exe. Para borrar todo, borrá la carpeta.
